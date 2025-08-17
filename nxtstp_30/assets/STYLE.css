@@ -1,0 +1,573 @@
+body {
+  background: #3B6A68;
+  margin: 0;  
+  padding: 0; 
+}
+
+ .hero-section {
+    position: relative;
+    width: 100%;
+    height: 350px; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-family: Arial, sans-serif;
+  }
+
+  .hero-background {
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-image: url('haws.jpg'); 
+    background-size: cover;
+    background-position: center;
+    filter: brightness(0.7) saturate(0.5); 
+    z-index: 1;
+  }
+
+ 
+  .hero-overlay {
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-color: rgba(87, 204, 217, 0.5); 
+    z-index: 2;
+  }
+
+  .hero-logo {
+    position: relative;
+    z-index: 3; 
+    max-width: 600px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-logo img {
+    max-width: 100%;
+    height: auto;
+  
+}
+
+
+.navbar {
+  background-color: #EEEBD3;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;  
+  align-items: center;        
+  
+   position: relative;
+  z-index: 1000;
+   
+}
+
+.navbar-left h1 {
+  color: #3A6C76;       
+  font-weight: bold;
+  font-size: 24px;       
+  margin: 0;            
+
+}
+
+.navbar-right a {
+  color: #3A6C76;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.navbar-right a:hover {
+  text-decoration: underline;
+}
+
+.contact{
+     font-size: 24px;
+   font-weight: bold;
+   text-align: center;
+   
+}
+
+.about{
+     font-size: 20px;
+   font-weight: bold;
+   text-align: center;
+}
+
+.home{
+     font-size: 24px;
+   font-weight: bold;
+   text-align: center;
+}
+
+.Footer {
+ position: fixed;
+   left: 0;
+   bottom: 0;
+   width: 100%;
+   background-color: #EEEBD3;
+   color: #3A6C76;
+   text-align: center;
+   font-size: 12px;
+   font-weight: bold;
+}
+ 
+.container {
+    display: flex;
+  flex-wrap: wrap; 
+  justify-content: center;
+  gap: 20px;
+  background-color: #3B6A68;
+  padding: 10px;
+}
+
+.card {
+  background: #fff;
+  padding: 20px;
+  flex: 1 1 45%;  
+  max-width: 600px;  
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.card iframe {
+  width: 100%;      
+  height: 300px;     
+  border: 0;
+}
+
+  .line{
+          background-color: #3B6A68;
+           height: 10%; 
+    width: 100%;
+      }
+    
+    
+.center-line {
+    background-color: #3B6A68;
+    width: 10px; 
+    height: auto;
+}
+     .bottom-line{
+       background-color: #3B6A68;
+           height: 50%; 
+    width: 100%;
+     }
+
+.benefits {
+  color: #EEEBD3;         
+  padding: 40px 20px;
+  max-width: 600px;
+  margin: 20px auto;
+  text-align: center;    
+  font-size: 16px;
+  display: block;
+}
+
+
+.about-us {
+  background-color: #3B6A68;
+  color: white;
+  padding: 60px 20px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.about-header {
+  max-width: 700px;
+  margin: 0 auto 60px auto;
+}
+
+.about-icon {
+ width: 150px;
+  height: 100px;             
+  object-fit: contain;        
+  margin-bottom: 20px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+
+}
+
+.about-header h2 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.about-header p {
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.statements {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  flex-wrap: wrap;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.statement {
+  max-width: 400px;
+  text-align: left;
+}
+
+.statement-icon {
+  width: 150px;
+  height: 150px;              
+  object-fit: contain;        
+  margin-bottom: 20px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  
+}
+
+.statement h3 {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: white;
+}
+
+.statement p {
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 1.4;
+  color: white;
+}
+
+
+.government-section {
+  background-color: #3B6A68;
+  padding: 60px 20px;
+  font-family: Arial, sans-serif;
+  color: white;
+
+  display: flex;
+  justify-content: center;
+}
+
+.government-wrapper {
+   max-width: 900px;
+  margin: 0 auto; 
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+  padding: 0 20px;
+}
+
+.agency {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 40px;
+  width: 100%;
+}
+
+.agency-icon {
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.agency-info {
+  flex: 1;
+}
+
+.agency-info h3 {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  text-align: left;
+}
+
+.agency-info p {
+  margin: 4px 0;
+  font-size: 14px;
+  line-height: 1.4;
+  text-align: left;
+}
+.gen {
+  margin: 0;  
+  padding: 0; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  background: url('haws.jpg') no-repeat center center fixed;
+  background-size: cover;
+  overflow: hidden;
+}
+
+.gen::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 188, 212, 0.3); 
+  z-index: 0;
+}
+
+.app {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 188, 212, 0.9); 
+  width: 500px;
+  height: 500px;
+  padding: 30px;
+  border-radius: 5px;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.4);
+  text-align: center;
+}
+
+.button-group {
+  display: flex;
+  gap: 15px; 
+  margin: 15px 0;
+  font-size: 30px;
+}
+
+.button-group a {
+  display: inline-block;
+  padding: 10px 25px;
+  background: #EEEBD3;
+  color: black;
+  text-decoration: none;
+  font-weight: normal;
+  border-radius: 3px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  transition: background 0.3s, transform 0.2s;
+}
+
+.button-group a:hover {
+  background: #FBC02D;
+  transform: scale(1.05);
+}
+
+.app img {
+  max-width: 100px; 
+  width: 20%;
+}
+
+.sign-up {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 188, 212, 0.9); 
+  width: 500px;
+  height: 500px;
+  padding: 30px;
+  border-radius: 5px;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.4);
+  text-align: center;
+}
+.sign-up img {
+  max-width: 100px; 
+  width: 20%;
+}
+
+
+.log {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 188, 212, 0.9); 
+  width: 500px;
+  height: 500px;
+  padding: 30px;
+  border-radius: 5px;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.4);
+  text-align: center;
+}
+.log img {
+  max-width: 100px; 
+  width: 20%;
+}
+.app .flogo {
+  width: 50%;
+  max-width: none;
+  height: 30%;
+}
+.log .flogo {
+  width: 30%;
+  max-width: none;
+  height: auto;
+}
+.sign-up .flogo {
+  width: 20%;
+  max-width: none;
+  height: auto;
+}
+
+.btn {
+     background-color: #EEEBD3;
+    border: none;
+    color: black;
+    padding: 10px 24px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    margin: 8px 0;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover{
+   background: #FBC02D;
+  transform: scale(1.05);
+}
+
+.input-field {
+  position: relative;
+  margin-bottom: 17px; /* adds space between inputs */
+}
+
+.input-field input {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #333; /* normal border */
+  border-radius: 5px;
+  background: #EEEBD3; /* remove white background */
+  outline: none;
+}
+
+.input-field label {
+  position: absolute;
+  top: 50%;
+  left: 12px;
+  transform: translateY(-50%);
+  background: transparent; /* removes white box behind label */
+  padding: 0 4px;
+  color: #333;
+  transition: 0.3s ease;
+  pointer-events: none;
+}
+
+/* when focused or text is entered */
+.input-field input:focus ~ label,
+.input-field input:not(:placeholder-shown) ~ label {
+  top: -8px;
+  left: 10px;
+  font-size: 12px;
+  background: #00bcd4; /* match background color instead of white */
+  color: #000;
+}
+
+
+.back-btn {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+  color: #000;   /* matches your theme */
+  background: #EEEBD3; /* semi-transparent background */
+  padding: 8px 12px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.back-btn:hover {
+  background: #FBC02D;
+}
+
+
+.conditions-box  {
+  margin: -1px 0;            /* reduce gap between lines */
+  font-size: 14px;
+  color: red;               /* highlight errors */
+  font-weight: bold;
+}
+
+
+@media (max-width: 768px) {
+
+    body {
+   
+
+    margin: 0;  
+ padding: 0; 
+
+}
+  .card {
+    flex-basis: 100%; 
+    max-width: 100%;
+  
+  }
+
+  .card iframe {
+    height: 250px; 
+  
+    }
+
+  .statements {
+    flex-direction: column;
+    gap: 40px;
+    align-items: center;
+  }
+
+  .statement {
+    max-width: 100%;
+    text-align: center;
+  }
+   .agency {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .agency-icon {
+    margin-bottom: 10px;
+  }
+
+  .agency-info, .agency-info p {
+    text-align: center;
+  }
+
+  .benefits {
+    padding: 20px 10px;
+    font-size: 14px;
+  }
+  .navbar {
+    flex-direction: column; 
+    align-items: center;   
+    padding: 10px 15px;
+  }
+
+  .navbar-left {
+    margin-bottom: 10px;   
+  }
+
+  .navbar-right {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+  }
+
+  .navbar-right a {
+    margin-left: 0;        
+    margin-bottom: 8px;    
+    font-size: 18px;       
+  }
+}
